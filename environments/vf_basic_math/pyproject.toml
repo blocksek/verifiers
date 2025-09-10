@@ -1,0 +1,13 @@
+[project]
+name = "vf-basic-math"
+version = "0.1.0"
+description = "Basic arithmetic environment for verifiers"
+tags = ["math", "single-turn", "example"]
+dependencies = ["verifiers>=0.1.2.post0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = ["vf_basic_math.py"]

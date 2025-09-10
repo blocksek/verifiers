@@ -1,0 +1,13 @@
+[project]
+name = "vf-basic-code"
+version = "0.1.0"
+description = "Basic Python output environment for verifiers"
+tags = ["code", "single-turn", "example"]
+dependencies = ["verifiers>=0.1.2.post0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = ["vf_basic_code.py"]
